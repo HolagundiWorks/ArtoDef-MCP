@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/ArtoDef.Mcp/ArtoDef.Mcp.csproj" />
+  <Project Path="tests/ArtoDef.Tests/ArtoDef.Tests.csproj" />
+  <Project Path="draft/src/Arto.Cad.Core/Arto.Cad.Core.csproj" />
+</Solution>
