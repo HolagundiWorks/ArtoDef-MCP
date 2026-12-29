@@ -41,6 +41,8 @@ It reads and writes wherever the path given to it points, as your Windows user. 
 saved itself, keeping a `.bak` copy of what was there. A DWG is never written; save it under a new `.dxf` name. The
 client's online service receives what it reads from your drawing.
 
+Developed by Holagundi Works · [office@hcworks.in](mailto:office@hcworks.in) · Made in Hosapete 🇮🇳
+
 ## Licence
 
 Apache 2.0; see [LICENSE](LICENSE), [NOTICE](NOTICE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
